@@ -32,3 +32,7 @@ venv.bak/
 *.so
 *.dll
 *.dylib
+.import/
+export.cfg
+export_presets.cfg
+.godot/
